@@ -227,7 +227,7 @@ async function postChatCompletionStream(baseUrl, apiKey, body, onDelta) {
 
     }
 
-    let payload = null;
+    let payload;
 
     try {
 
